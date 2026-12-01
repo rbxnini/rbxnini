@@ -1,64 +1,36 @@
-<div align="center">
+# Rodrigo Bonini
 
-<img src="./assets/rb-mark.svg" width="390" alt="Rodrigo Bonini — identidade visual do perfil" />
+**Desenvolvedor de software** · Backend, integrações e automação
 
-**Suporte e Análise de Sistemas** · Desenvolvimento Backend · Automação · Inteligência Artificial
+Desenvolvo soluções voltadas a problemas reais de negócio, com foco em aplicações backend, integração entre sistemas e automação de processos. Minha experiência de mais de cinco anos com sistemas empresariais me proporciona uma visão prática de regras de negócio, investigação de falhas e evolução de software.
 
-</div>
+Trabalho com Ruby on Rails e Python em projetos que envolvem APIs, processamento de dados e inteligência artificial aplicada.
 
----
+## Projetos selecionados
 
-### Perfil técnico
+**[Helpdesk AI](https://github.com/rbxnini/helpdesk-ai-n8n)**  
+Automação do processamento de atendimentos telefônicos, integrando transcrição de áudio, modelos de linguagem e geração de registros estruturados.  
+<sub>Python · n8n · AssemblyAI · Gemini</sub>
 
-```text
-             o──────o                        RODRIGO BONINI
-             │      │                        ─────────────────────────
-     o───────┤ ┌──┐ ├──────o                 AREA       Systems Support
-     │       │ │<>│ │      │                 DIRECTION  Backend Development
-  o──┤       │ └──┘ │      ├──o              FOCUS      APIs / Automation / AI
-     │       └──┬───┘      │                 LANGUAGES  Ruby / Python / JS
-     o──┐       │       ┌──o                 FRAMEWORK  Ruby on Rails
-        │   ┌───┴────┐  │                    DATA       SQL / PostgreSQL
-        o───┤  API   ├──o                    TOOLS      Git / n8n
-            └───┬────┘                       STUDIES    Information Systems
-                │
-             o──┴──o
-                │
-             [ READY ]
-```
+**[API Freight](https://github.com/rbxnini/api-freight)**  
+Projeto de desenvolvimento de APIs voltado ao contexto de logística e transporte.  
+<sub>Backend · APIs</sub>
 
-Atuo com **suporte e análise de sistemas**, trabalhando com resolução de problemas e compreensão de processos de software. Estou direcionando minha carreira para **desenvolvimento backend**, com interesse em APIs, automação e aplicações de inteligência artificial.
+**CampusVision**  
+Projeto acadêmico de visão computacional aplicado ao mapeamento de acessibilidade em ambientes internos.  
+<sub>Python · YOLO · OpenCV</sub>
 
-### Tecnologias
+## Tecnologias
 
-**Linguagens e backend**
+| Área | Tecnologias |
+| :--- | :--- |
+| Desenvolvimento | Ruby, Ruby on Rails, Python, JavaScript |
+| Integrações | APIs REST, JSON, n8n |
+| Banco de dados | SQL, PostgreSQL |
+| Inteligência artificial | Modelos de linguagem, visão computacional |
+| Versionamento | Git, GitHub |
 
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
-![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-D30001?style=flat-square&logo=rubyonrails&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+## Formação
 
-**Ferramentas e áreas de interesse**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![APIs](https://img.shields.io/badge/REST_APIs-355C7D?style=flat-square)
-
-### Projetos
-
-| Projeto | Descrição | Tecnologias |
-| :--- | :--- | :--- |
-| **[AI Helpdesk](https://github.com/rbxnini/helpdesk-ai-n8n)** | Automação para transcrever e organizar informações de atendimentos. | n8n, APIs, IA |
-| **[API Freight](https://github.com/rbxnini/api-freight)** | Projeto de desenvolvimento e integração de APIs. | Backend, APIs |
-| **CampusVision** | Projeto acadêmico de mapeamento de acessibilidade com visão computacional. Repositório privado. | Python, YOLO, OpenCV |
-
-### Formação e desenvolvimento
-
-- **Sistemas de Informação** — FHO
-- **Introdução à Inteligência Artificial com Python** — HarvardX / edX
-- Estudos e projetos práticos em **Ruby on Rails**, **APIs**, bancos de dados e automação
-
----
-<sub>GitHub: [@rbxnini](https://github.com/rbxnini)</sub>
+**Sistemas de Informação** — FHO  
+**Introdução à Inteligência Artificial com Python** — HarvardX / edX
